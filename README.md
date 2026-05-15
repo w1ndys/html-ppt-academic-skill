@@ -40,7 +40,7 @@
 在支持 AgentSkills 的环境中安装：
 
 ```bash
-npx skills add https://github.com/<your-org-or-user>/html-ppt-academic-skill
+npx skills add https://github.com/w1ndys/html-ppt-academic-skill
 ```
 
 如果你是本地开发或私有仓库使用，也可以把本仓库放到 Agent 的 skills 目录中，让 Agent 能读取 `SKILL.md`。
