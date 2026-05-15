@@ -41,6 +41,16 @@ open examples/my-defense/index.html
 open examples/thesis-defense-demo/index.html
 ```
 
+## 示例图片
+
+答辩封面页示例：
+
+![论文答辩封面页示例](assets/example-thesis-cover.svg)
+
+技术路线页示例：
+
+![技术路线页示例](assets/example-method-roadmap.svg)
+
 ## 仓库结构
 
 ```text
